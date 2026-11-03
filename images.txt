@@ -7,3 +7,4 @@ ghcr.io/sameersbn/redmine:5.1.10
 ghcr.io/sameersbn/redmine:6.1.0
 ghcr.io/sameersbn/postgresql:15
 nobbe/ignis:latest
+apnar/rsync-server:latest
