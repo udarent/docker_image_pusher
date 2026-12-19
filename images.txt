@@ -1,10 +1,1 @@
-gitea/gitea:28.4-rootless
-apkdv/siyuan-unlock:v3.7.3
-apkdv/siyuan-unlock:v3.7.0
-apkdv/siyuan-unlock:v3.6.5
-ghcr.io/sameersbn/redmine:5.1.8
-ghcr.io/sameersbn/redmine:5.1.10
-ghcr.io/sameersbn/redmine:6.1.0
-ghcr.io/sameersbn/postgresql:15
-nobbe/ignis:latest
-apnar/rsync-server:latest
+ghcr.io/liangminmx/80h5:latest
